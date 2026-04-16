@@ -132,10 +132,10 @@ class NuguriGameGUI:
         controls = tk.Frame(frame, pady=10)
         controls.pack()
 
-        tk.Button(controls, text="↑", width=5, command=lambda: self.move("up")).grid(row=0, column=1, padx=2, pady=2)
-        tk.Button(controls, text="←", width=5, command=lambda: self.move("left")).grid(row=1, column=0, padx=2, pady=2)
-        tk.Button(controls, text="↓", width=5, command=lambda: self.move("down")).grid(row=1, column=1, padx=2, pady=2)
-        tk.Button(controls, text="→", width=5, command=lambda: self.move("right")).grid(row=1, column=2, padx=2, pady=2)
+        tk.Button(controls, text="Up", width=5, command=lambda: self.move("up")).grid(row=0, column=1, padx=2, pady=2)
+        tk.Button(controls, text="Left", width=5, command=lambda: self.move("left")).grid(row=1, column=0, padx=2, pady=2)
+        tk.Button(controls, text="Down", width=5, command=lambda: self.move("down")).grid(row=1, column=1, padx=2, pady=2)
+        tk.Button(controls, text="Right", width=5, command=lambda: self.move("right")).grid(row=1, column=2, padx=2, pady=2)
         tk.Button(controls, text="Restart", width=10, command=self.restart).grid(row=2, column=0, columnspan=3, pady=(6, 2))
 
         legend = tk.Label(
