@@ -89,7 +89,7 @@ def write_log(result: str, score: int, turn: int) -> None:
 class NuguriGameGUI:
     def __init__(self, root: tk.Tk) -> None:
         self.root = root
-        self.root.title("Nuguri Game")
+        self.root.title("테스트")
         self.state = build_initial_state()
 
         self.status_var = tk.StringVar()

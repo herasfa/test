@@ -1,4 +1,4 @@
-# Nuguri Game
+# 테스트
 
 A simple game where a raccoon (`N`) collects food (`F`) while avoiding traps (`X`).
 
