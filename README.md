@@ -5,7 +5,7 @@ A simple game where a raccoon (`N`) collects food (`F`) while avoiding traps (`X
 ## Run
 
 ```powershell
-python src/nuguri_game_gui.py
+python src/test_game_gui.py
 ```
 
 ## Controls
@@ -15,10 +15,10 @@ python src/nuguri_game_gui.py
 
 ## Output
 
-- Last run log: `output/logs/nuguri_last_run.log`
+- Last run log: `output/logs/test_last_run.log`
 
 ## Terminal Version
 
 ```powershell
-python src/nuguri_game.py
+python src/test_game.py
 ```

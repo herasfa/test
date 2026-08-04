@@ -78,7 +78,7 @@ def apply_move(pos: Position, direction: str) -> Position:
 def write_log(result: str, score: int, turn: int) -> None:
     log_dir = Path("output/logs")
     log_dir.mkdir(parents=True, exist_ok=True)
-    log_path = log_dir / "nuguri_last_run.log"
+    log_path = log_dir / "test_last_run.log"
     timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     log_path.write_text(
         f"time={timestamp}\nresult={result}\nscore={score}\nturn={turn}\n",
@@ -229,7 +229,7 @@ class NuguriGameGUI:
 
     def _finish_dialog(self, title: str, text: str) -> None:
         write_log(self.state.result, self.state.score, self.state.turn)
-        messagebox.showinfo(title, f"{text}\n\nLog: output/logs/nuguri_last_run.log")
+        messagebox.showinfo(title, f"{text}\n\nLog: output/logs/test_last_run.log")
 
 
 def main() -> None:
