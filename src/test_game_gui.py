@@ -78,7 +78,7 @@ def apply_move(pos: Position, direction: str) -> Position:
 def write_log(result: str, score: int, turn: int) -> None:
     log_dir = Path("output/logs")
     log_dir.mkdir(parents=True, exist_ok=True)
-    log_path = log_dir / "nuguri_last_run.log"
+    log_path = log_dir / "test_last_run.log"
     timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     log_path.write_text(
         f"time={timestamp}\nresult={result}\nscore={score}\nturn={turn}\n",
@@ -89,7 +89,7 @@ def write_log(result: str, score: int, turn: int) -> None:
 class NuguriGameGUI:
     def __init__(self, root: tk.Tk) -> None:
         self.root = root
-        self.root.title("Nuguri Game")
+        self.root.title("테스트")
         self.state = build_initial_state()
 
         self.status_var = tk.StringVar()
@@ -132,10 +132,10 @@ class NuguriGameGUI:
         controls = tk.Frame(frame, pady=10)
         controls.pack()
 
-        tk.Button(controls, text="↑", width=5, command=lambda: self.move("up")).grid(row=0, column=1, padx=2, pady=2)
-        tk.Button(controls, text="←", width=5, command=lambda: self.move("left")).grid(row=1, column=0, padx=2, pady=2)
-        tk.Button(controls, text="↓", width=5, command=lambda: self.move("down")).grid(row=1, column=1, padx=2, pady=2)
-        tk.Button(controls, text="→", width=5, command=lambda: self.move("right")).grid(row=1, column=2, padx=2, pady=2)
+        tk.Button(controls, text="Up", width=5, command=lambda: self.move("up")).grid(row=0, column=1, padx=2, pady=2)
+        tk.Button(controls, text="Left", width=5, command=lambda: self.move("left")).grid(row=1, column=0, padx=2, pady=2)
+        tk.Button(controls, text="Down", width=5, command=lambda: self.move("down")).grid(row=1, column=1, padx=2, pady=2)
+        tk.Button(controls, text="Right", width=5, command=lambda: self.move("right")).grid(row=1, column=2, padx=2, pady=2)
         tk.Button(controls, text="Restart", width=10, command=self.restart).grid(row=2, column=0, columnspan=3, pady=(6, 2))
 
         legend = tk.Label(
@@ -229,7 +229,7 @@ class NuguriGameGUI:
 
     def _finish_dialog(self, title: str, text: str) -> None:
         write_log(self.state.result, self.state.score, self.state.turn)
-        messagebox.showinfo(title, f"{text}\n\nLog: output/logs/nuguri_last_run.log")
+        messagebox.showinfo(title, f"{text}\n\nLog: output/logs/test_last_run.log")
 
 
 def main() -> None:

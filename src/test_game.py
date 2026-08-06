@@ -95,7 +95,7 @@ def apply_move(pos: Position, command: str) -> Position:
 def write_log(result: str, score: int, turn: int) -> None:
     log_dir = Path("output/logs")
     log_dir.mkdir(parents=True, exist_ok=True)
-    log_path = log_dir / "nuguri_last_run.log"
+    log_path = log_dir / "test_last_run.log"
     timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     log_path.write_text(
         f"time={timestamp}\nresult={result}\nscore={score}\nturn={turn}\n",
@@ -150,7 +150,7 @@ def main() -> None:
         state.turn += 1
 
     write_log(result=result, score=state.score, turn=state.turn)
-    print("Run log saved: output/logs/nuguri_last_run.log")
+    print("Run log saved: output/logs/test_last_run.log")
 
 
 if __name__ == "__main__":
